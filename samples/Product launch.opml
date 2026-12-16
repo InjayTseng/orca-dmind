@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Product launch</title>
+  </head>
+  <body>
+    <outline text="Product launch">
+      <outline text="Goals">
+        <outline text="1,000 sign-ups"/>
+        <outline text="Two press mentions"/>
+      </outline>
+      <outline text="Product">
+        <outline text="Onboarding">
+          <outline text="Welcome screen"/>
+          <outline text="Sample project"/>
+        </outline>
+        <outline text="Fix top ten bugs"/>
+        <outline text="Release notes"/>
+      </outline>
+      <outline text="Website">
+        <outline text="Landing page">
+          <outline text="Headline"/>
+          <outline text="Screenshots"/>
+        </outline>
+        <outline text="Pricing"/>
+      </outline>
+      <outline text="Marketing">
+        <outline text="Launch post"/>
+        <outline text="Email the waitlist"/>
+        <outline text="Social">
+          <outline text="Teaser"/>
+          <outline text="Launch day"/>
+        </outline>
+      </outline>
+      <outline text="After launch">
+        <outline text="Read every reply"/>
+        <outline text="Weekly numbers"/>
+        <outline text="Plan version 1.1"/>
+      </outline>
+    </outline>
+  </body>
+</opml>

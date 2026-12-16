@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Weekly review</title>
+  </head>
+  <body>
+    <outline text="Weekly review">
+      <outline text="Inbox">
+        <outline text="Clear email" _done="true"/>
+        <outline text="Empty downloads folder" _done="true"/>
+        <outline text="File receipts"/>
+      </outline>
+      <outline text="Projects">
+        <outline text="Kitchen shelves">
+          <outline text="Measure the wall" _done="true"/>
+          <outline text="Buy brackets" _done="true"/>
+          <outline text="Sand and paint"/>
+          <outline text="Mount the boards"/>
+          <outline text="Put the jars back"/>
+        </outline>
+        <outline text="Photo album">
+          <outline text="Pick 40 photos" _done="true"/>
+          <outline text="Order prints"/>
+          <outline text="Write captions"/>
+        </outline>
+      </outline>
+      <outline text="Home">
+        <outline text="Water the plants" _done="true"/>
+        <outline text="Book the boiler service"/>
+        <outline text="Return library books" _done="true"/>
+      </outline>
+    </outline>
+  </body>
+</opml>

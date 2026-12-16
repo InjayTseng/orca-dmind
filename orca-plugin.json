@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "dmind",
+  "name": "dmind",
+  "version": "0.1.0",
+  "description": "Edit OPML outlines as a keyboard-first, collapsible mind map.",
+  "author": {
+    "name": "David Tseng",
+    "url": "https://github.com/InjayTseng"
+  },
+  "repository": "https://github.com/InjayTseng/orca-dmind",
+  "homepage": "https://dmind.bluehat.tw",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "A product launch plan open as a collapsible mind map"
+  },
+  "screenshots": [
+    {
+      "path": "images/01-hero.png",
+      "alt": "A product launch plan open as a mind map"
+    },
+    {
+      "path": "images/02-focus.png",
+      "alt": "Focus on one chapter of a book outline"
+    },
+    {
+      "path": "images/03-done.png",
+      "alt": "Weekly review with done marks and progress counts"
+    },
+    {
+      "path": "images/04-theme.png",
+      "alt": "The same map in dark mode"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "mindmap",
+        "title": "Mind map",
+        "extensions": [".opml"],
+        "entry": "editor/main.ts",
+        "priority": "default",
+        "contentKind": "text",
+        "frame": "isolated"
+      }
+    ],
+    "newFiles": [
+      {
+        "id": "mindmap",
+        "title": "New mind map",
+        "extension": ".opml",
+        "template": "templates/empty.opml"
+      }
+    ]
+  }
+}

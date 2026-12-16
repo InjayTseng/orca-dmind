@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Book outline</title>
+  </head>
+  <body>
+    <outline text="The Quiet Garden">
+      <outline text="Part one: Seeds">
+        <outline text="Moving to the old house"/>
+        <outline text="The overgrown yard"/>
+        <outline text="First winter"/>
+      </outline>
+      <outline text="Part two: Roots">
+        <outline text="Clearing the beds">
+          <outline text="Finding the stone path"/>
+          <outline text="A neighbour's advice"/>
+        </outline>
+        <outline text="Planting by the calendar">
+          <outline text="Early peas"/>
+          <outline text="The tomato mistake"/>
+        </outline>
+        <outline text="Rain, then none">
+          <outline text="Building the water barrel"/>
+          <outline text="What survived"/>
+        </outline>
+      </outline>
+      <outline text="Part three: Harvest">
+        <outline text="Too many courgettes"/>
+        <outline text="Sharing the surplus"/>
+        <outline text="Saving seeds"/>
+      </outline>
+      <outline text="Epilogue">
+        <outline text="Ten years on"/>
+      </outline>
+    </outline>
+  </body>
+</opml>
