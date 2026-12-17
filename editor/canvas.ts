@@ -597,6 +597,12 @@ export class MindCanvas {
 		} else if (e.key === "ArrowLeft" || e.key === "ArrowRight" || e.key === "ArrowUp" || e.key === "ArrowDown") {
 			this.handleArrow(e);
 			handled = true;
+		} else if (mod && alt && (e.code === "Slash" || e.key === "/" || e.key === "?" || e.key === "÷")) {
+			if (this.once("fold-all")) {
+				this.editor.toggleFoldSubtopics(this.viewRootID);
+				this.revealPrimary();
+			}
+			handled = true;
 		} else if (mod && (e.key === "/" || e.code === "Slash" || e.key === "?")) {
 			if (this.once("fold")) this.toggleFold();
 			handled = true;

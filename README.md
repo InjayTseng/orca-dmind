@@ -24,7 +24,8 @@ Select a topic, then:
 | Finish typing | `Return`; `Tab` finishes and adds a child; `Esc` cancels |
 | Delete a topic and its branch | `Delete` |
 | Parent / child / sibling | `←` `→` `↑` `↓` |
-| Fold / unfold a branch | `Cmd-/` or click the circle |
+| Fold / unfold one branch | `Cmd-/` or click the circle |
+| Collapse to one level / expand the whole map | `Option-Cmd-/` |
 | Move among siblings | `Cmd-↑` / `Cmd-↓` |
 | Indent / outdent | `Cmd-→` / `Cmd-←` |
 | Mark done | `Cmd-D` |

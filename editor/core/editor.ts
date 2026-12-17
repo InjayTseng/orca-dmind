@@ -283,6 +283,21 @@ export class MapEditor {
 		this.perform(n.collapsed ? "Expand" : "Collapse", (m) => setCollapsed(m, id, !n.collapsed));
 	}
 
+	/** Folds every branch under `rootID`, leaving that topic open so only its
+	 *  direct children show. If anything under it is already folded, unfolds
+	 *  the whole subtree instead. */
+	toggleFoldSubtopics(rootID: NodeID): void {
+		const root = nodeOf(this.map, rootID);
+		if (!root || root.children.length === 0) return;
+		const branches = branchesBelow(root);
+		if (branches.length === 0) return;
+		const unfold = root.collapsed || branches.some((t) => t.collapsed);
+		this.perform(unfold ? "Expand All Subtopics" : "Collapse Subtopics", (m) => {
+			setCollapsed(m, rootID, false);
+			for (const t of branches) setCollapsed(m, t.id, !unfold);
+		});
+	}
+
 	reorderSelection(by: number): void {
 		const id = this.selection.primary;
 		if (id === null || id === this.map.root.id) return;
@@ -383,6 +398,16 @@ export class MapEditor {
 			.map((id) => nodeOf(this.map, id))
 			.filter((t): t is Topic => t !== null);
 	}
+}
+
+/** Descendants that have children of their own. */
+function branchesBelow(topic: Topic): Topic[] {
+	const out: Topic[] = [];
+	for (const child of topic.children) {
+		if (child.children.length > 0) out.push(child);
+		out.push(...branchesBelow(child));
+	}
+	return out;
 }
 
 function mapsEqual(a: MindMap, b: MindMap): boolean {
